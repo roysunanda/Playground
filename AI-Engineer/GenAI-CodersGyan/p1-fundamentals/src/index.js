@@ -8,7 +8,7 @@ const client = new OpenAI({
 
 const response = await client.responses.create({
   model: "gpt-5.6-luna",
-  input: "what is your name and which model are you ?",
+  input: "write a short story about how dinosours are extinct?",
 });
 
 console.log(response.output_text);
