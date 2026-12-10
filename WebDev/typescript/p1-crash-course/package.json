@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "tsc-watch --onSuccess \"node ./dist/chapter-1.js\""
+    "dev": "tsc-watch --onSuccess \"node ./dist/section-1.js\"",
+    "check": "pnpm exec tsc --ignoreConfig --noEmit src/section-1.ts"
   },
   "keywords": [],
   "author": "",
