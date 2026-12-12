@@ -50,14 +50,18 @@
 
 {
   "compilerOptions": {
-    "module": "es2022",
     "target": "esnext",
-    // "rootDir": "./src",
-    // "outDir": "./dist",
+    "lib": [
+      "ESNext"
+    ],
+
+    "module": "nodenext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
     "strict": true,
-    "moduleResolution": "bundler",
-    "skipLibCheck": true,
-    "noEmit": true,
+    // "skipLibCheck": true,
+    // "noEmit": true,
     "types": [
       "node"
     ]
