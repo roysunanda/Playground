@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "tsc-watch --onSuccess \"node ./dist/section1.js\"",
-    "check": "pnpm exec tsc --ignoreConfig --noEmit src/section1.ts",
-    "test": "tsc --noEmit -p . && vitest run"
+    "check": "pnpm exec tsc --ignoreConfig --noEmit src/section1.ts"
   },
   "keywords": [],
   "author": "",

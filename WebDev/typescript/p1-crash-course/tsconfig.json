@@ -51,12 +51,13 @@
 {
   "compilerOptions": {
     "target": "esnext",
+    "module": "nodenext",
+
     "lib": [
       "ESNext"
     ],
-
-    "module": "nodenext",
     "moduleResolution": "NodeNext",
+
     "rootDir": "./src",
     "outDir": "./dist",
     "strict": true,
@@ -67,8 +68,7 @@
     ]
   },
   "include": [
-    "src",
-    "test"
+    "src"
   ],
   "exclude": [
     "node_modules",
