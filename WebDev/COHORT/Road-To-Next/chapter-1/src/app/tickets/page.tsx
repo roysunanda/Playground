@@ -1,4 +1,5 @@
 import { initialTickets } from "@/data";
+import Link from "next/link";
 
 export default function TicketsPage() {
   return (
@@ -6,6 +7,12 @@ export default function TicketsPage() {
       {initialTickets.map((ticket) => (
         <div key={ticket.id}>
           <h2>{ticket.title}</h2>
+          <Link
+            href={`/tickets/${ticket.id}`}
+            className="text-sm underline"
+          >
+            View
+          </Link>
         </div>
       ))}
     </div>
